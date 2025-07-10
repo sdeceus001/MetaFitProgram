@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MetaFit: Nutrition & Fitness Lab - Empowering Lifelong Health</title>
+    <!-- Tailwind CSS CDN for easy styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8; /* Light blue-gray background */
+        }
+        /* Custom scrollbar for a smoother look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #e2e8f0; /* Light gray for track */
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #60a5fa; /* Blue for thumb */
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #3b82f6; /* Darker blue on hover */
+        }
+        /* Subtle animation for hero button */
+        @keyframes pulse-grow {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.03); }
+            100% { transform: scale(1); }
+        }
+        .animate-pulse-grow {
+            animation: pulse-grow 2s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Navigation Bar -->
+    <nav class="bg-white shadow-lg p-4 sticky top-0 z-50 rounded-b-xl">
+        <div class="container mx-auto flex justify-between items-center flex-wrap">
+            <a href="#" class="text-2xl font-bold text-blue-600 rounded-lg p-2 hover:text-blue-800 transition duration-300">MetaFit Lab</a>
+            <div class="block lg:hidden">
+                <button id="nav-toggle" class="flex items-center px-3 py-2 border rounded text-blue-500 border-blue-500 hover:text-blue-700 hover:border-blue-700">
+                    <svg class="fill-current h-3 w-3" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><title>Menu</title><path d="M0 3h20v2H0V3zm0 6h20v2H0V9zm0 6h20v2H0v15z"/></svg>
+                </button>
+            </div>
+            <div class="w-full flex-grow lg:flex lg:items-center lg:w-auto hidden" id="nav-content">
+                <ul class="text-lg lg:flex justify-end flex-1 items-center">
+                    <li class="lg:mr-6 mt-4 lg:mt-0">
+                        <a href="#home" class="block text-gray-700 hover:text-blue-600 transition duration-300 rounded-lg p-2 hover:bg-blue-100">Home</a>
+                    </li>
+                    <li class="lg:mr-6 mt-4 lg:mt-0">
+                        <a href="#overview" class="block text-gray-700 hover:text-blue-600 transition duration-300 rounded-lg p-2 hover:bg-blue-100">Overview</a>
+                    </li>
+                    <li class="lg:mr-6 mt-4 lg:mt-0">
+                        <a href="#founder" class="block text-gray-700 hover:text-blue-600 transition duration-300 rounded-lg p-2 hover:bg-blue-100">Meet the Founder</a>
+                    </li>
+                    <li class="lg:mr-6 mt-4 lg:mt-0">
+                        <a href="#programs" class="block text-gray-700 hover:text-blue-600 transition duration-300 rounded-lg p-2 hover:bg-blue-100">Weekly Focus</a>
+                    </li>
+                    <li class="lg:mr-6 mt-4 lg:mt-0">
+                        <a href="#showcase" class="block text-gray-700 hover:text-blue-600 transition duration-300 rounded-lg p-2 hover:bg-blue-100">Student Showcase</a>
+                    </li>
+                    <li class="lg:mr-6 mt-4 lg:mt-0">
+                        <a href="#schedule" class="block text-gray-700 hover:text-blue-600 transition duration-300 rounded-lg p-2 hover:bg-blue-100">Schedule</a>
+                    </li>
+                    <li class="lg:mr-6 mt-4 lg:mt-0">
+                        <a href="#contact" class="block text-gray-700 hover:text-blue-600 transition duration-300 rounded-lg p-2 hover:bg-blue-100">Contact</a>
+                    </li>
+                    <li class="mt-4 lg:mt-0">
+                        <a href="#enroll" class="bg-green-500 text-white px-6 py-3 rounded-full hover:bg-green-600 transition duration-300 shadow-lg block text-center">Join MetaFit!</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="relative bg-gradient-to-r from-blue-700 to-purple-800 text-white py-20 px-4 text-center rounded-b-xl shadow-lg">
+        <div class="container mx-auto">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-4 leading-tight">MetaFit: Nutrition & Fitness Lab</h1>
+            <p class="text-lg md:text-xl mb-8 max-w-3xl mx-auto">
+                Empowering middle and high school students with lifelong skills in nutritional literacy, metabolic health, hands-on cooking, and physical fitness.
+            </p>
+            <a href="#overview" class="bg-yellow-400 text-blue-800 px-8 py-4 rounded-full text-lg font-semibold hover:bg-yellow-300 transition duration-300 shadow-xl transform hover:scale-105 animate-pulse-grow">Learn More About MetaFit</a>
+        </div>
+    </header>
+
+    <!-- Program Overview Section -->
+    <section id="overview" class="container mx-auto py-16 px-4">
+        <div class="flex flex-col lg:flex-row items-center justify-center gap-12">
+            <div class="lg:w-1/2">
+                <h2 class="text-4xl font-bold text-blue-700 mb-6 rounded-lg p-2">Program Overview</h2>
+                <p class="text-lg leading-relaxed mb-6">
+                    MetaFit: Nutrition & Fitness Lab is a comprehensive, after-school initiative designed to empower middle and high school students with foundational knowledge in nutrition, culinary skills, and physical fitness. Through engaging lessons, cooking labs, and guided training, MetaFit instills habits that promote long-term health, confidence, and resilience. With school support, this program can become a model of holistic, health-forward enrichment.
+                </p>
+                <h3 class="text-3xl font-bold text-purple-700 mb-4 rounded-lg p-2">Why MetaFit Matters</h3>
+                <p class="text-lg leading-relaxed mb-6">
+                    Amid rising adolescent rates of diabetes, hypertension, and obesity, MetaFit delivers early, hands-on intervention. It equips students with practical tools and the "why" behind healthy living – creating a generation that’s informed, proactive, and proud of their health journey.
+                </p>
+                <h3 class="text-3xl font-bold text-blue-700 mb-4 rounded-lg p-2">Key Outcomes for Our Students</h3>
+                <ul class="list-disc list-inside text-lg leading-relaxed space-y-2">
+                    <li>Improved student awareness of food’s role in long-term health.</li>
+                    <li>Increased confidence in preparing healthy meals.</li>
+                    <li>Enhanced physical fitness and exercise self-efficacy.</li>
+                    <li>Prevention-focused education addressing diabetes and hypertension.</li>
+                    <li>Positive identity development through self-discipline and self-care.</li>
+                </ul>
+            </div>
+            <div class="lg:w-1/2">
+                <img src="https://placehold.co/600x400/8b5cf6/ffffff?text=Students+Learning+Wellness" alt="Students engaged in wellness activities" class="rounded-3xl shadow-xl w-full h-auto object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet the Founder Section -->
+    <section id="founder" class="bg-purple-50 py-16 px-4 rounded-xl shadow-inner">
+        <div class="container mx-auto text-center">
+            <h2 class="text-4xl font-bold text-purple-700 mb-12 rounded-lg p-2">Meet the Founder: Soniel Deceus</h2>
+            <div class="flex flex-col lg:flex-row items-center justify-center gap-12">
+                <div class="lg:w-1/3">
+                    <img src="https://placehold.co/300x300/6b7280/ffffff?text=Soniel+Deceus" alt="Soniel Deceus, Founder of MetaFit Lab" class="rounded-full shadow-lg w-64 h-64 mx-auto object-cover border-4 border-blue-300">
+                </div>
+                <div class="lg:w-2/3 text-left">
+                    <p class="text-lg leading-relaxed mb-4">
+                        MetaFit: Nutrition & Fitness Lab was founded by **Soniel Deceus**, a passionate and dedicated **PhysEd and Health Teacher**. With years of experience guiding students towards healthier lifestyles, Soniel recognized a critical need for a program that goes beyond traditional health education, offering practical, hands-on skills for long-term well-being.
+                    </p>
+                    <p class="text-lg leading-relaxed mb-4">
+                        Soniel's vision for MetaFit stems from a deep commitment to empowering young people to understand their bodies, make informed nutritional choices, and embrace physical activity as a cornerstone of a healthy life. This program is a direct reflection of Soniel's belief that prevention and early intervention are key to combating the rising rates of chronic illnesses in adolescents.
+                    </p>
+                    <p class="text-lg leading-relaxed">
+                        Through MetaFit, Soniel aims to instill not just knowledge, but also the confidence, discipline, and self-care habits that will serve students well throughout their lives, fostering a generation that is truly proactive about their health journey.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Weekly Focus / Program Structure Section -->
+    <section id="programs" class="bg-blue-50 py-16 px-4 rounded-xl shadow-inner">
+        <div class="container mx-auto text-center">
+            <h2 class="text-4xl font-bold text-blue-700 mb-12 rounded-lg p-2">Our Weekly Focus</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Program Card 1: Nutrition + Cooking Lab -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-2">
+                    <img src="https://placehold.co/300x200/ef4444/ffffff?text=Cooking+Lab" alt="Cooking lab icon" class="w-24 h-24 mx-auto mb-6 rounded-full object-cover">
+                    <h3 class="text-2xl font-semibold text-blue-600 mb-4">Mondays & Tuesdays: Nutrition + Cooking Lab</h3>
+                    <p class="text-gray-700">
+                        Dive into interactive lessons on nutrition, food science, and metabolic health. Followed by hands-on food prep and cooking instruction, building essential kitchen literacy and meal creation skills.
+                    </p>
+                </div>
+
+                <!-- Program Card 2: MetaMove: Physical Fitness Training -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-2">
+                    <img src="https://placehold.co/300x200/22c55e/ffffff?text=Fitness+Training" alt="Fitness training icon" class="w-24 h-24 mx-auto mb-6 rounded-full object-cover">
+                    <h3 class="text-2xl font-semibold text-blue-600 mb-4">Thursdays: MetaMove - Physical Fitness Training</h3>
+                    <p class="text-gray-700">
+                        Engage in calisthenics, functional training, weightlifting basics, and aerobic conditioning. Our goal is to build cardiovascular health, muscular strength, and healthy exercise habits.
+                    </p>
+                </div>
+
+                <!-- Program Card 3: Wellness Fridays -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-2">
+                    <img src="https://placehold.co/300x200/3b82f6/ffffff?text=Wellness+Day" alt="Wellness day icon" class="w-24 h-24 mx-auto mb-6 rounded-full object-cover">
+                    <h3 class="text-2xl font-semibold text-blue-600 mb-4">Fridays: Wellness Fridays</h3>
+                    <p class="text-gray-700">
+                        A day for creative culinary exploration with "Cooking Freestyle" and active recovery with "Open Gym/Play" for movement, team games, and relaxation.
+                    </p>
+                </div>
+
+            </div>
+            <a href="#schedule" class="mt-12 inline-block bg-purple-600 text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-purple-700 transition duration-300 shadow-xl transform hover:scale-105">View Full Weekly Schedule</a>
+        </div>
+    </section>
+
+    <!-- Student Showcase Section -->
+    <section id="showcase" class="container mx-auto py-16 px-4">
+        <h2 class="text-4xl font-bold text-blue-700 text-center mb-12 rounded-lg p-2">Student Showcase: Our Journey in Pictures & Videos</h2>
+        <p class="text-lg text-center mb-10 max-w-3xl mx-auto">
+            Witness the passion, learning, and fun happening daily at MetaFit! Here's a glimpse into our cooking labs, fitness sessions, and wellness activities.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+            <!-- Image 1 -->
+            <div class="bg-white p-4 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                <img src="https://placehold.co/600x400/fcd34d/000000?text=Cooking+Success" alt="Students proudly showing off their cooked meal" class="w-full h-48 object-cover rounded-xl mb-4">
+                <p class="text-center font-semibold text-gray-700">Mastering healthy recipes!</p>
+            </div>
+            <!-- Image 2 -->
+            <div class="bg-white p-4 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                <img src="https://placehold.co/600x400/818cf8/000000?text=Fitness+Fun" alt="Students exercising together" class="w-full h-48 object-cover rounded-xl mb-4">
+                <p class="text-center font-semibold text-gray-700">Building strength and teamwork.</p>
+            </div>
+            <!-- Image 3 -->
+            <div class="bg-white p-4 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                <img src="https://placehold.co/600x400/a78bfa/000000?text=Nutrition+Lesson" alt="Students engaged in a nutrition lesson" class="w-full h-48 object-cover rounded-xl mb-4">
+                <p class="text-center font-semibold text-gray-700">Discovering the power of food.</p>
+            </div>
+        </div>
+
+        <!-- Video Showcase -->
+        <div class="max-w-4xl mx-auto bg-white p-6 rounded-2xl shadow-lg">
+            <h3 class="text-3xl font-bold text-purple-700 text-center mb-6">MetaFit in Action!</h3>
+            <div class="relative pt-[56.25%]"> <!-- 16:9 Aspect Ratio -->
+                <!-- Placeholder for an embedded video (e.g., from YouTube or Vimeo) -->
+                <!-- Replace 'YOUR_VIDEO_EMBED_URL' with the actual embed URL for your video -->
+                <iframe class="absolute top-0 left-0 w-full h-full rounded-xl" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <p class="text-center text-gray-600 mt-6 text-sm">
+                *Note: For actual video uploads and a dynamic gallery, a backend system is required. This section provides a visual representation.
+            </p>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="container mx-auto py-16 px-4">
+        <h2 class="text-4xl font-bold text-blue-700 text-center mb-12 rounded-lg p-2">MetaFit Weekly Schedule</h2>
+        <div class="overflow-x-auto bg-white p-6 rounded-2xl shadow-lg">
+            <table class="min-w-full divide-y divide-gray-200">
+                <thead class="bg-blue-100">
+                    <tr>
+                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase tracking-wider rounded-tl-lg">Time</th>
+                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase tracking-wider">Monday</th>
+                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase tracking-wider">Tuesday</th>
+                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase tracking-wider">Thursday</th>
+                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase tracking-wider rounded-tr-lg">Friday</th>
+                    </tr>
+                </thead>
+                <tbody class="bg-white divide-y divide-gray-200">
+                    <tr>
+                        <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">2:35 PM - 3:05 PM</td>
+                        <td class="px-6 py-4 whitespace-nowrap bg-blue-50 rounded-md">Nutrition Lesson</td>
+                        <td class="px-6 py-4 whitespace-nowrap bg-blue-50 rounded-md">Nutrition Lesson</td>
+                        <td class="px-6 py-4 whitespace-nowrap bg-green-50 rounded-md">Fitness Warm-up & Intro</td>
+                        <td class="px-6 py-4 whitespace-nowrap bg-purple-50 rounded-md">Cooking Freestyle</td>
+                    </tr>
+                    <tr>
+                        <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">3:05 PM - 4:30 PM</td>
+                        <td class="px-6 py-4 whitespace-nowrap bg-red-50 rounded-md">Cooking Lab</td>
+                        <td class="px-6 py-4 whitespace-nowrap bg-red-50 rounded-md">Cooking Lab</td>
+                        <td class="px-6 py-4 whitespace-nowrap bg-green-50 rounded-md">Physical Training</td>
+                        <td class="px-6 py-4 whitespace-nowrap bg-indigo-50 rounded-md">Open Gym/Play</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="text-center text-gray-600 mt-8 text-sm">
+            *This is a snapshot of our weekly schedule. Specific themes and activities rotate monthly.
+        </p>
+    </section>
+
+    <!-- Call to Action / Enrollment Section -->
+    <section id="enroll" class="bg-purple-700 text-white py-20 px-4 text-center rounded-xl shadow-lg my-16">
+        <div class="container mx-auto">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">Ready to Join MetaFit?</h2>
+            <p class="text-lg md:text-xl mb-8 max-w-3xl mx-auto">
+                Empower your child with lifelong health skills. Spaces are limited – secure their spot today!
+            </p>
+            <a href="#contact" class="bg-white text-purple-700 px-8 py-4 rounded-full text-lg font-semibold hover:bg-gray-100 transition duration-300 shadow-xl transform hover:scale-105">Contact Us to Enroll</a>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="container mx-auto py-16 px-4">
+        <h2 class="text-4xl font-bold text-blue-700 text-center mb-12 rounded-lg p-2">Get in Touch</h2>
+        <div class="max-w-2xl mx-auto bg-white p-8 rounded-2xl shadow-lg">
+            <p class="text-lg text-center mb-8">
+                Have questions or ready to enroll your middle or high school student? We'd love to hear from you!
+            </p>
+            <!-- Added direct contact info -->
+            <div class="text-center mb-8 space-y-2">
+                <p class="text-lg font-semibold text-gray-800">Email: <a href="mailto:sdeceus@bostonpublicschools.org" class="text-blue-600 hover:underline">sdeceus@bostonpublicschools.org</a></p>
+                <p class="text-lg font-semibold text-gray-800">Phone: <a href="tel:+17816005677" class="text-blue-600 hover:underline">781-600-5677</a></p>
+            </div>
+            <form action="#" method="POST" class="space-y-6">
+                <div>
+                    <label for="name" class="block text-sm font-medium text-gray-700">Your Name</label>
+                    <input type="text" id="name" name="name" class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-blue-500 focus:border-blue-500 sm:text-sm" placeholder="Parent/Guardian Name" required>
+                </div>
+                <div>
+                    <label for="email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                    <input type="email" id="email" name="email" class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-blue-500 focus:border-blue-500 sm:text-sm" placeholder="your.email@example.com" required>
+                </div>
+                <div>
+                    <label for="phone" class="block text-sm font-medium text-gray-700">Phone Number (Optional)</label>
+                    <input type="tel" id="phone" name="phone" class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-blue-500 focus:border-blue-500 sm:text-sm" placeholder="(123) 456-7890">
+                </div>
+                <div>
+                    <label for="message" class="block text-sm font-medium text-gray-700">Your Message</label>
+                    <textarea id="message" name="message" rows="5" class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-blue-500 focus:border-blue-500 sm:text-sm" placeholder="Tell us about your student and your interest in MetaFit..." required></textarea>
+                </div>
+                <div class="text-center">
+                    <button type="submit" class="inline-flex justify-center py-3 px-8 border border-transparent shadow-sm text-lg font-medium rounded-full text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 transition duration-300 transform hover:scale-105">
+                        Send Message
+                    </button>
+                </div>
+            </form>
+            <p class="text-center text-gray-600 mt-6 text-sm">
+                *Note: This form is for inquiries only. For official registration, please contact us directly or inquire about our dedicated registration process.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-10 px-4 text-center rounded-t-xl mt-16">
+        <div class="container mx-auto">
+            <p class="mb-4">&copy; 2025 MetaFit: Nutrition & Fitness Lab. All rights reserved.</p>
+            <div class="flex justify-center space-x-6">
+                <a href="#" class="text-gray-400 hover:text-white transition duration-300">Privacy Policy</a>
+                <a href="#" class="text-gray-400 hover:text-white transition duration-300">Terms of Service</a>
+            </div>
+            <p class="mt-6 text-gray-500 text-sm">Prepared by: Soniel Deceus (PhysEd Teacher)</p>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for mobile navigation toggle
+        document.getElementById('nav-toggle').onclick = function() {
+            document.getElementById('nav-content').classList.toggle('hidden');
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+
+                // Hide mobile nav after clicking a link
+                if (!document.getElementById('nav-content').classList.contains('hidden')) {
+                    document.getElementById('nav-content').classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
