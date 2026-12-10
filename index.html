@@ -1,8 +1,6 @@
 
 
 
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -42,6 +40,37 @@
             animation: pulse-grow 2s infinite ease-in-out;
         }
     </style>
+    <style id="mf-desktop-nav">
+        @media (min-width: 1024px) {
+            nav > .container { flex-wrap: nowrap; }
+            nav > .container > a { flex: none; white-space: nowrap; }
+            #nav-content { margin-left: .5rem; }
+            #nav-content > ul {
+                display: flex;
+                flex-wrap: nowrap;
+                gap: clamp(.2rem, .7vw, .8rem);
+                font-size: clamp(.875rem, 1.15vw, 1.05rem);
+            }
+            #nav-content > ul > li { flex: none; margin: 0; }
+            #nav-content > ul > li > a { white-space: nowrap; }
+            #nav-content > ul > li > a:not([href="#enroll"]) {
+                padding-left: .35rem;
+                padding-right: .35rem;
+            }
+            #nav-content > ul > li > a[href="#enroll"] {
+                padding-left: .8rem;
+                padding-right: .8rem;
+            }
+            #nav-content .mf-nav-showcase-links {
+                display: flex;
+                align-items: center;
+                gap: .15rem;
+            }
+            #nav-content .mf-nav-showcase-links > a {
+                font-size: clamp(.8125rem, 1vw, .9375rem);
+            }
+        }
+    </style>
 </head>
 <body class="text-gray-800">
 
@@ -68,7 +97,7 @@
                     <li class="lg:mr-6 mt-4 lg:mt-0">
                         <a href="#programs" class="block text-gray-700 hover:text-blue-600 transition duration-300 rounded-lg p-2 hover:bg-blue-100">Weekly Focus</a>
                     </li>
-                    <li class="lg:mr-6 mt-4 lg:mt-0">
+                    <li class="lg:mr-6 mt-4 lg:mt-0 mf-nav-showcase-links">
                         <a href="#showcase" class="block text-gray-700 hover:text-blue-600 transition duration-300 rounded-lg p-2 hover:bg-blue-100">What Students Will Do</a>
                         <a href="#student-videos" class="block text-gray-700 hover:text-blue-600 transition duration-300 rounded-lg p-2 hover:bg-blue-100">Student Showcase</a>
                     </li>
@@ -675,7 +704,6 @@ body #programs h2{font-family:Georgia,serif;font-size:clamp(2rem,4vw,3rem);lette
 </script>
 </body>
 </html>
-
 
 
 
